@@ -1,8 +1,8 @@
-# version=8
-# issued_at=1797000397
-# expires_at=1828536397
+# version=9
+# issued_at=1797002251
+# expires_at=1828538251
 # min_app_version=1.1.5
-# dex_sha256:1.1.5=b10fc325df1bccbd242880b75176bfd9caf708b591b1d01a39ead74f13101588
+# dex_sha256:1.1.5=5805e94ba279d69e21f6767b61fe0de89888cb2aaab649111946bf878688555c
 # so_sha256:1.1.5=49eead66c9fc02cb8575eaffe15cdeec5f112d447cf544cd3ab57eace4f9c50e
 9125354106CA
 446e06ac
