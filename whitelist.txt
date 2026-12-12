@@ -1,9 +1,7 @@
-# version=10
-# issued_at=1797058433
-# expires_at=1828594433
-# min_app_version=1.1.5
-# dex_sha256:1.1.5=058342a49dad7aa9fdb8e426edc8aaad50e1d6f61eb03943c21bdcbd1af7f95e
-# so_sha256:1.1.5=49eead66c9fc02cb8575eaffe15cdeec5f112d447cf544cd3ab57eace4f9c50e
+# version=11
+# issued_at=1797065713
+# expires_at=1828601713
+# min_app_version=1.1.4
 9125354106CA
 446e06ac
 912615510318
@@ -154,3 +152,4 @@ PDNP03J000030665
 FY233431097E
 912528610109
 PDNP06J100023619
+9125274102FD
