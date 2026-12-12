@@ -1,6 +1,6 @@
-# version=11
-# issued_at=1797065713
-# expires_at=1828601713
+# version=12
+# issued_at=1797067900
+# expires_at=1828603900
 # min_app_version=1.1.4
 9125354106CA
 446e06ac
@@ -152,4 +152,3 @@ PDNP03J000030665
 FY233431097E
 912528610109
 PDNP06J100023619
-9125274102FD
