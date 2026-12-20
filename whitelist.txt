@@ -1,6 +1,6 @@
-# version=46
-# issued_at=1797750796
-# expires_at=1829286796
+# version=47
+# issued_at=1797750810
+# expires_at=1829286810
 # min_app_version=1.1.8
 # so_sha256:1.1.5=49eead66c9fc02cb8575eaffe15cdeec5f112d447cf544cd3ab57eace4f9c50e
 # so_sha256:1.1.6=49eead66c9fc02cb8575eaffe15cdeec5f112d447cf544cd3ab57eace4f9c50e
@@ -167,3 +167,4 @@ PDNP03J000017533
 BSFV56Q260195777
 912603510617
 324643618941
+912526710AC0
