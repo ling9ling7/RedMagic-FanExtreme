@@ -1,6 +1,6 @@
-# version=44
-# issued_at=1797689644
-# expires_at=1829225644
+# version=45
+# issued_at=1797748327
+# expires_at=1829284327
 # min_app_version=1.1.8
 # so_sha256:1.1.5=49eead66c9fc02cb8575eaffe15cdeec5f112d447cf544cd3ab57eace4f9c50e
 # so_sha256:1.1.6=49eead66c9fc02cb8575eaffe15cdeec5f112d447cf544cd3ab57eace4f9c50e
@@ -167,3 +167,4 @@ PDNP03J000017533
 BSFV56Q260195777
 912603510617
 324643618941
+912526710ACO
