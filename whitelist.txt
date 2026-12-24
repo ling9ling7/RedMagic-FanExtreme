@@ -1,6 +1,6 @@
-# version=49
-# issued_at=1797994925
-# expires_at=1829530925
+# version=50
+# issued_at=1798099675
+# expires_at=1829635675
 # min_app_version=1.1.8
 # so_sha256:1.1.5=49eead66c9fc02cb8575eaffe15cdeec5f112d447cf544cd3ab57eace4f9c50e
 # so_sha256:1.1.6=49eead66c9fc02cb8575eaffe15cdeec5f112d447cf544cd3ab57eace4f9c50e
@@ -171,3 +171,4 @@ BSFV56Q260195777
 324643618941
 912526710AC0
 912631510C2E
+912628010114
